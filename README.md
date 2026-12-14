@@ -4,7 +4,7 @@
 
 这里不承诺能考过。2027 年的考试日和报名日以 [中国计算机技术职业资格网](https://www.ruankao.org.cn/) 当年通知为准；本库只按「5 月下旬考试、3–4 月报名」这种近年常见窗口来排计划。
 
-这一版先把目录固定下来，方便审结构。部分章节已有笔记，其余目录是占位，深内容继续往同一分支补。
+目录已经固定。各章笔记可以直接按下面的表跳转。技术栈、角色、数据量和效果，没在项目素材里写实的，仍然标「待你补充」。
 
 ## 目录
 
@@ -30,13 +30,13 @@ resources/                视频与官方链接（占位）
 | [plan/](plan/README.md) | 从 2026-12 中旬排到 2027-05 的周计划，以及每日清单 | 已有正文 |
 | [knowledge/00-index.md](knowledge/00-index.md) | 全库地图 | 已有 |
 | [knowledge/01-综合知识/](knowledge/01-综合知识/README.md) | 计算机、安全、数据库、架构、质量属性等 | 已有模块笔记 |
-| [knowledge/02-案例分析/](knowledge/02-案例分析/README.md) | 系统计划、层次式、云原生、SOA、安全、大数据、嵌入式 | 目录说明 |
-| [knowledge/03-论文/](knowledge/03-论文/README.md) | 结构模板和评分关注点。故事不写在这里 | 目录说明 |
-| [knowledge/建模/](knowledge/建模/README.md) | 功能模型，以及它们怎么对应三科得分 | 目录说明 |
+| [knowledge/02-案例分析/](knowledge/02-案例分析/README.md) | 系统计划、层次式、云原生、SOA、安全、大数据、嵌入式 | 已有题型笔记 |
+| [knowledge/03-论文/](knowledge/03-论文/README.md) | 结构模板和评分关注点。故事不写在这里 | 已有写法 |
+| [knowledge/建模/](knowledge/建模/README.md) | 功能模型，以及它们怎么对应三科得分 | 已有专篇 |
 | [knowledge/项目管理/](knowledge/项目管理/README.md) | 软考项目管理，例子用疾控项目 | 已有要点 |
 | [projects/](projects/README.md) | 你的七套系统。**论文默认写应急指挥** | 已有素材骨架 |
-| [practice/](practice/README.md) | 架构判断、功能模型、项目管理短练 | 目录说明 |
-| [resources/](resources/README.md) | 公开课、大纲、报名入口 | 目录说明 |
+| [practice/](practice/README.md) | 架构判断、功能模型、项目管理短练 | 已有短练 |
+| [resources/](resources/README.md) | 公开课、大纲、报名入口 | 已有链接 |
 
 ## 建议怎么看
 

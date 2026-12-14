@@ -14,4 +14,4 @@
 
 例子用应急指挥及其上下游。金额、角色、工期一律留「待你补充」。
 
-短练会放在 [practice/](../../practice/README.md)。
+短练：[项目管理短练](../../practice/project-management.md)。

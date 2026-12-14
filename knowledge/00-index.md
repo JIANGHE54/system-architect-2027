@@ -23,19 +23,19 @@
 
 ## 案例分析
 
-[02-案例分析](02-案例分析/README.md)：题型目录已定，分题笔记尚未展开。
+[02-案例分析](02-案例分析/README.md)，先看 [怎么答案例](02-案例分析/00-怎么答案例.md)。
 
 ## 论文
 
-写法放在 [03-论文](03-论文/README.md)。  
-你的项目事实放在 [projects](../projects/README.md)，主项目是 [应急指挥系统](../projects/03-应急指挥系统.md)。
+写法在 [03-论文](03-论文/README.md)：[结构](03-论文/00-论文结构模板.md)、[评分关注点](03-论文/01-评分关注点.md)、[题型如何套回指挥系统](03-论文/02-题型怎么套到应急指挥.md)。  
+项目事实在 [projects](../projects/README.md)，主项目是 [应急指挥系统](../projects/03-应急指挥系统.md)。
 
 ## 功能模型
 
-[建模](建模/README.md)：用例、数据流图、活动图、状态图、功能分解、结构化与面向对象、4+1。章节正文尚未展开。
+[建模](建模/README.md)，入口是 [总览](建模/00-功能模型总览.md)。疾控三个练习场景在 [09-疾控场景](建模/09-疾控场景.md)。
 
 ## 练习与资料
 
 - [周计划与每日清单](../plan/README.md)
-- [练习](../practice/README.md)
-- [视频与链接](../resources/README.md)
+- [架构短练](../practice/architect-thinking.md)、[功能模型练习](../practice/功能模型练习.md)、[项目管理短练](../practice/project-management.md)
+- [视频](../resources/videos.md)、[报名与大纲链接](../resources/links.md)
