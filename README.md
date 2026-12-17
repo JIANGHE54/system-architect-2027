@@ -13,14 +13,14 @@ README.md                 本文件：仓库是什么、目录怎么走
 plan/                     周计划、每日清单
 knowledge/
   00-index.md             知识地图（从这里跳章节）
-  01-综合知识/            综合选择的模块笔记
-  02-案例分析/            案例题题型（占位）
-  03-论文/                论文结构、评分、写法（占位）
-  建模/                   功能模型：用例、DFD、活动图、状态图、4+1（占位）
+  01-综合知识/            综合选择的模块笔记（含专业英语）
+  02-案例分析/            案例题题型
+  03-论文/                论文结构、评分、写法
+  建模/                   功能模型：用例、DFD、活动图、状态图、4+1
   项目管理/               范围进度成本、可行性、切换、干系人
-projects/                 七套疾控系统素材；论文主项目是应急指挥
-practice/                 短练（占位）
-resources/                视频与官方链接（占位）
+projects/                 七套疾控系统素材；论文主项目是应急指挥；事实采集表
+practice/                 短练、场景卡、案例整题、计算例题
+resources/                视频与官方链接
 ```
 
 ## 各目录做什么
@@ -29,19 +29,19 @@ resources/                视频与官方链接（占位）
 | --- | --- | --- |
 | [plan/](plan/README.md) | 从 2026-12 中旬排到 2027-05 的周计划，以及每日清单 | 已有正文 |
 | [knowledge/00-index.md](knowledge/00-index.md) | 全库地图 | 已有 |
-| [knowledge/01-综合知识/](knowledge/01-综合知识/README.md) | 计算机、安全、数据库、架构、质量属性等 | 已有模块笔记 |
-| [knowledge/02-案例分析/](knowledge/02-案例分析/README.md) | 系统计划、层次式、云原生、SOA、安全、大数据、嵌入式 | 已有题型笔记 |
+| [knowledge/01-综合知识/](knowledge/01-综合知识/README.md) | 计算机、安全、数据库、架构、质量属性、专业英语等 | 已有模块笔记 |
+| [knowledge/02-案例分析/](knowledge/02-案例分析/README.md) | 系统计划、信息系统架构、层次式、云原生、SOA、Web 与缓存、安全、大数据、嵌入式 | 已有题型笔记 |
 | [knowledge/03-论文/](knowledge/03-论文/README.md) | 结构模板和评分关注点。故事不写在这里 | 已有写法 |
 | [knowledge/建模/](knowledge/建模/README.md) | 功能模型，以及它们怎么对应三科得分 | 已有专篇 |
 | [knowledge/项目管理/](knowledge/项目管理/README.md) | 软考项目管理，例子用疾控项目 | 已有要点 |
-| [projects/](projects/README.md) | 你的七套系统。**论文默认写应急指挥** | 已有素材骨架 |
-| [practice/](practice/README.md) | 架构判断、功能模型、项目管理短练 | 已有短练 |
+| [projects/](projects/README.md) | 你的七套系统。**论文默认写应急指挥** | 已有素材骨架；事实等你填 [采集表](projects/事实采集表.md) |
+| [practice/](practice/README.md) | 架构判断、功能模型、项目管理短练；场景卡、案例整题、计算例题 | 已有练习 |
 | [resources/](resources/README.md) | 公开课、大纲、报名入口 | 已有链接 |
 
 ## 建议怎么看
 
 1. 先看上面的树，确认分类是否符合你的记法。
-2. 论文素材只进 [projects/](projects/README.md)，主文件是 [应急指挥系统](projects/03-应急指挥系统.md)。
+2. 论文素材只进 [projects/](projects/README.md)，主文件是 [应急指挥系统](projects/03-应急指挥系统.md)。先填 [事实采集表](projects/事实采集表.md)。仓库是公开的，单位和数量按表里的说明匿名填写。
 3. 概念笔记进 `knowledge/`，不要把某一次项目的事实写进综合知识章节。
 4. 不知道的技术栈、角色、数据量保持「待你补充」，不要为了凑论文去编。
 

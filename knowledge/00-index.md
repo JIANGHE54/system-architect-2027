@@ -49,4 +49,6 @@
 
 - [周计划与每日清单](../plan/README.md)
 - [架构短练](../practice/architect-thinking.md)、[功能模型练习](../practice/功能模型练习.md)、[项目管理短练](../practice/project-management.md)
+- [质量属性场景卡](../practice/质量属性场景卡.md)、[案例整题](../practice/案例整题.md)、[计算例题](../practice/计算例题.md)
+- [项目事实采集表](../projects/事实采集表.md)
 - [视频](../resources/videos.md)、[报名与大纲链接](../resources/links.md)
