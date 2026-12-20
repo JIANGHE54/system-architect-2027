@@ -23,8 +23,8 @@
 | 路径 | 放什么 |
 | --- | --- |
 | [plan/](plan/README.md) | 周计划、每日清单 |
-| [knowledge/01-综合知识/](knowledge/01-综合知识/README.md) | 综合选择题的 13 个模块 |
-| [knowledge/02-案例分析/](knowledge/02-案例分析/README.md) | 案例题型：系统计划、信息系统架构、层次式、云原生、SOA、Web 与缓存、安全、大数据、嵌入式 |
+| [knowledge/01-综合知识/](knowledge/01-综合知识/README.md) | 综合选择题的 14 个模块（含专业英语、设计模式） |
+| [knowledge/02-案例分析/](knowledge/02-案例分析/README.md) | 案例题型：系统计划、信息系统架构、层次式、云原生、SOA、Web 与缓存、分布式事务与 CAP、安全、大数据、嵌入式 |
 | [knowledge/03-论文/](knowledge/03-论文/README.md) | 论文怎么写；项目事实不放这里 |
 | [knowledge/建模/](knowledge/建模/README.md) | 用例、DFD、活动图、状态图、4+1 |
 | [knowledge/项目管理/](knowledge/项目管理/README.md) | 范围、进度、成本、切换、干系人 |
